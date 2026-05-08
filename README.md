@@ -13,3 +13,5 @@ Aplikasi CRUD sederhana menggunakan:
 - Hapus Data
 - Upload Foto
 - Validasi JavaScript
+
+## harus tetap tenang
